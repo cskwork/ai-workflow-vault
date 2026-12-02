@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "type": "image",
+      "name": "ad_kf1_hook",
+      "model": "Nano Banana 2.1",
+      "ratio": "16:9",
+      "res": "2K",
+      "count": 1,
+      "refs": ["/abs/path/to/character_master_ref.png"],
+      "prompt": "High-end 3D Pixar-style commercial still frame, Dutch Angle slight dynamic tilt, 35mm lens, shallow depth of field. Cool steel-blue pain-point scene contrasted with one warm amber-gold focal spotlight representing the product trigger. Zero text, zero letters, zero watermark."
+    },
+    {
+      "type": "video",
+      "name": "ad_v1_hook",
+      "model": "Veo 3.1 - Quality",
+      "ratio": "16:9",
+      "res": "1080p",
+      "count": 1,
+      "start": "/abs/path/to/ad_kf1_hook.jpg",
+      "prompt": "Smooth energetic dolly-in camera movement starting from this exact frame. Cool-to-warm lighting flip on action trigger. Crisp 24fps 3D animation, zero text, zero distortion."
+    }
+  ]
+}

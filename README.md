@@ -14,6 +14,7 @@ Current purpose:
 | Workflow | Purpose | Status |
 |---|---|---|
 | YouTube Shorts AI Learning Video | Turn an AI concept into a researched, narrated, premium 9:16 educational Short | v1 saved |
+| Higgsfield-Directed Hybrid Commercial Ad | Combine Higgsfield ad shot grammar, Google Flow Veo 3.1, Chromium real UI motion, ElevenLabs v4 VO, and -14 LUFS audio | v1 saved |
 | Design Workflow Studio | Placeholder for the separate UI/UX design workflow; can be imported next | planned |
 
 ## Structure

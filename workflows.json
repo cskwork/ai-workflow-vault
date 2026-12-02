@@ -10,6 +10,15 @@
       "page": "workflows/youtube-shorts-ai-learning.html"
     },
     {
+      "id": "higgsfield-commercial-ad",
+      "title": "Higgsfield-Directed Hybrid Commercial Ad",
+      "subtitle": "Combine Higgsfield ad shot grammar, Google Flow (Nano Banana 2.1 + Veo 3.1 Quality), deterministic Chromium UI motion, ElevenLabs v4 VO, and -14 LUFS audio mastering.",
+      "status": "v1 saved",
+      "audience": "Product marketing & YouTube commercial campaigns",
+      "qualityGate": "Character lock, native 1.0x Veo, real UI motion, -14 LUFS, 10-beat QA",
+      "page": "workflows/higgsfield-commercial-ad.html"
+    },
+    {
       "id": "design-workflow-studio",
       "title": "Design Workflow Studio",
       "subtitle": "Placeholder for the separate Gemini/Stitch/Codex design workflow to be integrated next.",
